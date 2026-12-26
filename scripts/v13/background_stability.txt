@@ -1,0 +1,19 @@
+Manifest Elegance v13 background stability
+
+Source PNG frames in /workspace/manifest/v13/seq (240 frames, 1920x1080).
+
+Frame 0 is identical to /workspace/manifest/v10/preview_0440.png (max difference 0).
+
+Dark, low-glow pixels beside the top and bottom beams (luminance < 62 and extracted glow < 1.5):
+- temporal std mean 0.057, p95 0.50
+- high-pass correlation against frame 0 stays at or above 0.9998 across the loop
+- mean absolute change vs frame 0 is about 0.04 to 0.07
+
+Pixels outside the glow support, beside those beams, have temporal std mean 0.007.
+The watch, hands, diagonal beams, and side chevrons have temporal range 0.
+
+The decoded MP4 (H.264, CRF 10) is similar on those dark pixels: temporal std mean 0.068, high-pass correlation against frame 0 about 0.9991 to 0.9992. Decode error on dark low-glow pixels averages 0.62 levels.
+
+Side crops across the loop show the dark grain locked while only the beam glow moves. The moving layer is the v12 glow_hp extraction composited over the static plate. It still contains faint vertical streaks, but those do not measurably drag the dark background grain, so the grain was not removed from the moving layer.
+
+Loop seam: mean change from frame 239 to frame 0 is 0.025, in line with the median consecutive-frame change of 0.026.

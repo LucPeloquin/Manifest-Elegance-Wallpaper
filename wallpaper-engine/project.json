@@ -1,0 +1,14 @@
+{
+  "title": "Manifest Elegance Clock",
+  "description": "Static Manifest Elegance watch face with the updated wisp colors. The hour and minute hands follow the computer's local time; the minute hand steps once per minute. Nothing else moves.",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "tags": ["Clock"],
+  "visibility": "public",
+  "contentrating": "Everyone",
+  "general": {
+    "properties": {},
+    "supportsaudioprocessing": false
+  }
+}

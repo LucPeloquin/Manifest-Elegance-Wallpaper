@@ -1,0 +1,48 @@
+CLIPPING (float composite before rounding), compared with frame 0
+frame 0: below 0 samples 0, above 255 samples 0, min 0.00, max 255.00
+   saved pixels newly at 0 where frame0 >3: 0; newly at 255 where frame0 <252: 0
+frame 60: below 0 samples 2237, above 255 samples 699, min -18.81, max 271.31
+   lo bbox y 0-1079 x 914-1066
+   hi bbox y 0-1079 x 938-1043
+   saved pixels newly at 0 where frame0 >3: 2852; newly at 255 where frame0 <252: 950
+frame 120: below 0 samples 0, above 255 samples 0, min 0.00, max 255.00
+   saved pixels newly at 0 where frame0 >3: 0; newly at 255 where frame0 <252: 0
+frame 180: below 0 samples 2253, above 255 samples 696, min -21.66, max 269.78
+   lo bbox y 0-1073 x 864-1005
+   hi bbox y 0-1079 x 876-967
+   saved pixels newly at 0 where frame0 >3: 2574; newly at 255 where frame0 <252: 990
+
+GLOW SUPPORT EDGES
+frame 60 top: tip shift +54.8px, support edges would land at 814.8 and 1189.8
+frame 60 bottom: tip shift +54.8px, support edges would land at 814.8 and 1189.8
+frame 180 top: tip shift -54.8px, support edges would land at 705.2 and 1080.2
+frame 180 bottom: tip shift -54.8px, support edges would land at 705.2 and 1080.2
+
+BACKGROUND STABILITY, source PNG frames
+dark low-glow beside beams n 408859 tvar mean 0.0621 p95 0.584 max 6.707 range mean 0.252 range p95 2.0 range max 22.0
+dark low-glow top L n 81569 tvar mean 0.0653 p95 0.687 max 2.808 range mean 0.262 range p95 3.0 range max 12.0
+dark low-glow top R n 84515 tvar mean 0.0583 p95 0.502 max 2.348 range mean 0.265 range p95 2.0 range max 10.0
+dark low-glow bot L n 120458 tvar mean 0.0691 p95 0.693 max 6.707 range mean 0.256 range p95 3.0 range max 22.0
+dark low-glow bot R n 122317 tvar mean 0.0556 p95 0.459 max 2.738 range mean 0.232 range p95 2.0 range max 12.0
+outside glow support n 449190 tvar mean 0.0097 p95 0.0 max 2.09 range mean 0.044 range p95 0.0 range max 9.0
+watch/center n 1226880 tvar mean 0.0 p95 0.0 max 0.0 range mean 0.0 range p95 0.0 range max 0.0
+src frame 30 dark hp corr vs f0 0.99989 mad 0.0519 max 7
+src frame 60 dark hp corr vs f0 0.99987 mad 0.0623 max 9
+src frame 90 dark hp corr vs f0 0.99989 mad 0.0519 max 7
+src frame 120 dark hp corr vs f0 1.0 mad 0.0 max 0
+src frame 150 dark hp corr vs f0 0.9999 mad 0.0526 max 9
+src frame 180 dark hp corr vs f0 0.99988 mad 0.0606 max 18
+src frame 210 dark hp corr vs f0 0.9999 mad 0.0526 max 9
+src frame 239 dark hp corr vs f0 0.99997 mad 0.0046 max 5
+outside top/bottom beam columns (incl. diagonals, watch, hands, glass): max change vs f0 0 changed samples 0
+watch face/hands box max temporal range 0.0
+source seam f239->f0 mean 0.0448 median step 0.0344 max step 0.0474
+
+DECODED MP4 frames (240, 1080, 1920)
+decoded dark low-glow n 408859 tvar mean 0.0743 p95 0.647 max 6.594 range mean 0.314 range p95 3.0 range max 22.0
+decode error darklow mean 0.62 full mean 0.717
+decoded frame 60 dark hp corr 0.99912 mad 0.0901
+decoded frame 120 dark hp corr 0.99921 mad 0.0515
+decoded frame 180 dark hp corr 0.99898 mad 0.0993
+decoded frame0 vs v10 gray mean 0.921 max 12
+decoded seam mean 0.1149 decoded first step 0.0601

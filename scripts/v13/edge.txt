@@ -1,0 +1,9 @@
+0 nz (760, 1135) edge vals 3.75 2.32 max 129.4
+20 nz (760, 1134) edge vals 0.98 0.11 max 101.8
+60 nz (762, 1135) edge vals 0.26 0.7 max 90.3
+100 nz (760, 1135) edge vals 1.68 0.87 max 113.4
+140 nz (760, 1135) edge vals 0.44 1.09 max 119.1
+930 nz (760, 1135) edge vals 0.74 2.43 max 30.4
+980 nz (760, 1135) edge vals 0.46 0.4 max 80.5
+1030 nz (760, 1135) edge vals 0.77 0.6 max 89.0
+1070 nz (760, 1135) edge vals 2.34 0.71 max 123.9

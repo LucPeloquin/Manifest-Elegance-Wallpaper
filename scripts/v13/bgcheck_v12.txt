@@ -1,0 +1,19 @@
+f0 vs v10 max 169.0 mean 0.370822548866272
+f0 vs v10 beam top max 128.0 mean 5.229928970336914
+f0 vs v10 beam bot max 169.0
+top L beside dark px 16887 tvar mean 0.486 tvar p95 1.795 tvar max 8.608 all tvar mean 1.021
+top R beside dark px 18526 tvar mean 0.32 tvar p95 1.726 tvar max 9.504 all tvar mean 0.964
+bot L beside dark px 21210 tvar mean 0.473 tvar p95 1.573 tvar max 7.076 all tvar mean 0.573
+bot R beside dark px 21619 tvar mean 0.335 tvar p95 1.657 tvar max 24.386 all tvar mean 1.245
+far left dark px 38157 tvar mean 0.0 tvar p95 0.0 tvar max 0.0 all tvar mean 0.0
+beam core top few dark 0
+outside anim dark px 404850 tvar mean 0.0 tvar p95 0.0 tvar max 0.0 all tvar mean 0.0
+top support L n 7858 tvar mean 1.329 p99 3.158
+top support R n 6064 tvar mean 1.383 p99 2.874
+bot support L n 12968 tvar mean 1.35 p99 10.307
+bot support R n 8278 tvar mean 1.142 p99 3.829
+largest top change frame 148 8.594583511352539
+top L dark dark diff mean 2.328 max 11.667 n 8899
+top R dark dark diff mean 2.235 max 10.667 n 7412
+bot L dark dark diff mean 1.243 max 17.333 n 14000
+bot R dark dark diff mean 2.949 max 29.0 n 11900

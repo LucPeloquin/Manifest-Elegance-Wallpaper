@@ -1,0 +1,9 @@
+static min -7.5871687 glow min -56.23305 p min 0.0
+static <0 count 11 static>255 0
+frame 0 lo 0 hi 0 min 0.0 max 255.0
+frame 60 lo 1468 hi 255 min -13.243825912475586 max 266.61181640625
+Traceback (most recent call last):
+  File "/workspace/manifest/v13/clipcheck.py", line 33, in <module>
+    yy,xx=np.where(lo)
+    ^^^^^
+ValueError: too many values to unpack (expected 2)

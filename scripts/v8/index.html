@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Manifest Elegance — local clock preview</title>
+<style>
+  html, body { margin: 0; background: #111; color: #eee; font-family: sans-serif; }
+  .wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px; }
+  canvas { width: min(96vw, 1280px); height: auto; background: #000; }
+  .note { opacity: 0.8; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <div class="note">Local preview. Hands use this computer's local time. The minute hand steps once per minute. The purple reflection stays fixed.</div>
+  <div id="t"></div>
+</div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const bg = new Image();
+bg.src = 'background_plate.png';
+const frames = new Array(720);
+function frameFor(date) {
+  const h = date.getHours() % 12;
+  const m = date.getMinutes();
+  return h * 60 + m;
+}
+function loadFrame(i) {
+  if (frames[i]) return frames[i];
+  const img = new Image();
+  img.src = 'preview_frames/m_' + String(i).padStart(3, '0') + '.webp';
+  frames[i] = img;
+  return img;
+}
+function draw() {
+  const now = new Date();
+  const i = frameFor(now);
+  const fr = loadFrame(i);
+  if (bg.complete && bg.naturalWidth) ctx.drawImage(bg, 0, 0);
+  if (fr.complete && fr.naturalWidth) ctx.drawImage(fr, 840, 400);
+  document.getElementById('t').textContent = now.toLocaleTimeString();
+}
+bg.onload = draw;
+setInterval(draw, 1000);
+draw();
+</script>
+</body>
+</html>

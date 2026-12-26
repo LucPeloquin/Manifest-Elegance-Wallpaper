@@ -1,0 +1,15 @@
+frame0 dx max 0.0
+frame0 vs v10 max 3.814697265625e-06 mean 6.785700445988141e-09
+frame0 beam max 3.814697265625e-06 1.9073486328125e-06
+0 max dx 0.0 beam mean diff 0.0
+20 max dx 18.27 beam mean diff 2.95
+40 max dx 39.36 beam mean diff 4.97
+60 max dx 57.66 beam mean diff 6.68
+80 max dx 68.29 beam mean diff 7.8
+100 max dx 68.48 beam mean diff 8.14
+120 max dx 58.29 beam mean diff 9.16
+140 max dx 52.68 beam mean diff 10.03
+160 max dx 53.95 beam mean diff 9.84
+180 max dx 46.54 beam mean diff 8.46
+200 max dx 32.43 beam mean diff 6.13
+220 max dx 15.39 beam mean diff 3.58

@@ -1,0 +1,5 @@
+max abs dx 60.902
+frame0 vs v10 max 0 mean 0.0
+frame0 top beam max 0 bottom beam max 0
+clip lo 397502 clip hi 98748
+wrote /workspace/manifest/v13/manifest_wisps_loop.mp4 /workspace/manifest/v13/manifest_wisps_loop.gif

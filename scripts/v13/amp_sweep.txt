@@ -1,0 +1,4 @@
+amp 24 max dx 39.87 max slope 2.45
+amp 28 max dx 46.51 max slope 2.858
+amp 32 max dx 53.16 max slope 3.266
+amp 36 max dx 59.8 max slope 3.675

@@ -1,0 +1,11 @@
+v12 phase0 max 29.145718
+v12 max abs 40.77402877807617 min of max 26.521509170532227 argmin 4
+centered max abs from approved 69.7676773071289 at 90
+y 0 centered range -29.4 0.1 span 29.5 | v12 range -14.7 14.7
+y 40 centered range -0.3 40.4 span 40.7 | v12 range -20.3 20.3
+y 80 centered range -26.2 17.9 span 44.1 | v12 range -22.0 22.0
+y 120 centered range -5.1 0.2 span 5.2 | v12 range -2.6 2.6
+y 1079 centered range -54.5 11.5 span 66.0 | v12 range -33.0 33.0
+y 1040 centered range -69.7 11.8 span 81.5 | v12 range -40.8 40.8
+y 1000 centered range -1.7 10.6 span 12.3 | v12 range -6.2 6.2
+y 950 centered range -2.7 0.5 span 3.2 | v12 range -1.6 1.6

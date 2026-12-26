@@ -1,0 +1,6 @@
+done
+min x 856 max x 1055 min y 440 max y 639
+frames touching crop edge 0 []
+13 mp4 (1080, 1920, 3) label px 237 gif (540, 960, 3)
+14 mp4 (1080, 1920, 3) label px 237 gif (540, 960, 3)
+15 mp4 (1080, 1920, 3) label px 237 gif (540, 960, 3)

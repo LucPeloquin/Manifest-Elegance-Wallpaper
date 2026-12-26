@@ -1,0 +1,7 @@
+v11 max abs dx over loop 14.562577247619629
+phase0 max 10.408539772033691
+y 0 dx range -5.26 5.26 span 10.53
+y 40 dx range -7.45 7.45 span 14.9
+y 80 dx range -8.03 8.03 span 16.07
+y 1079 dx range -11.79 11.79 span 23.57
+y 1000 dx range -2.13 2.13 span 4.26

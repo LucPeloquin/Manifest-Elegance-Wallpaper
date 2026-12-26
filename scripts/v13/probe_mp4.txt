@@ -1,0 +1,9 @@
+codec_name=h264
+width=1920
+height=1080
+pix_fmt=yuv420p
+r_frame_rate=30/1
+duration=8.000000
+nb_frames=240
+-rw-r--r-- 1 box box 1341393 Dec 25 13:57 v13/manifest_wisps_loop.gif
+-rw-r--r-- 1 box box 1933059 Dec 25 13:57 v13/manifest_wisps_loop.mp4

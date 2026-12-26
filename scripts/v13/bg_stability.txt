@@ -1,0 +1,43 @@
+src (240, 1080, 1920)
+frame0 identical True max diff 0
+dark low-glow beside beams n 413224 tvar mean 0.0565 p95 0.499 max 4.239 range mean 0.215 range p95 2.0 range max 16.0
+dark low-glow top L n 83047 tvar mean 0.0901 p95 0.974 max 3.636 range mean 0.355 range p95 4.0 range max 16.0
+dark low-glow top R n 85760 tvar mean 0.0378 p95 0.0 max 2.292 range mean 0.166 range p95 0.0 range max 11.0
+dark low-glow bot L n 121499 tvar mean 0.0472 p95 0.508 max 2.763 range mean 0.159 range p95 2.0 range max 7.0
+dark low-glow bot R n 122918 tvar mean 0.0561 p95 0.482 max 4.239 range mean 0.209 range p95 2.0 range max 14.0
+outside glow support n 449926 tvar mean 0.0065 p95 0.0 max 2.32 range mean 0.028 range p95 0.0 range max 7.0
+watch/center n 1226880 tvar mean 0.0 p95 0.0 max 0.0 range mean 0.0 range p95 0.0 range max 0.0
+src frame 30 dark hp corr 0.9999 mad 0.04
+src frame 60 dark hp corr 0.99988 mad 0.0493
+src frame 90 dark hp corr 0.99986 mad 0.0565
+src frame 120 dark hp corr 0.99985 mad 0.0645
+src frame 150 dark hp corr 0.99982 mad 0.0657
+src frame 180 dark hp corr 0.99986 mad 0.056
+src frame 210 dark hp corr 0.9999 mad 0.0439
+decoded (240, 1080, 1920)
+decoded dark low-glow n 413224 tvar mean 0.068 p95 0.574 max 4.28 range mean 0.274 range p95 2.0 range max 16.0
+decode error darklow mean 0.62 p95 2.0 max 5.0
+decode error full mean 0.716
+decoded frame 60 dark hp corr 0.99922 mad 0.0748
+decoded frame 120 dark hp corr 0.99907 mad 0.0935
+decoded frame 180 dark hp corr 0.99906 mad 0.0886
+source seam max 15.0 mean 0.02019241824746132
+source first step mean 0.01995997317135334
+decoded seam mean 0.09134114533662796 decoded first step 0.029988426715135574
+left design max temporal range 0.0 max vs f0 0.0
+right design max temporal range 0.0 max vs f0 0.0
+watch max temporal range 0.0 max vs f0 0.0
+v11 frames 240
+v13 centroid span y 8 62.63
+v13 centroid span y 40 41.49
+v13 centroid span y 80 33.21
+v13 centroid span y 1000 28.9
+v13 centroid span y 1040 37.33
+v13 centroid span y 1070 47.6
+v11 centroid span y 8 2.99
+v11 centroid span y 40 9.23
+v11 centroid span y 80 14.41
+v11 centroid span y 1000 4.01
+v11 centroid span y 1040 23.72
+v11 centroid span y 1070 16.2
+v13 peak displacement from approved pose 60.90 px; v11 centered peak 24.92 px

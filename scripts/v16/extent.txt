@@ -1,0 +1,6 @@
+done
+union of hand pixels over 720 renders: y 439 641 x 854 1056
+hand pixels outside crop: 0
+margins: top 39 bottom 8 left 14 right 13
+rerender 0440 == v10 preview_0440: True
+webp m_280 vs lossless crop: max 34 mean 2.315 px changed 56682

@@ -1,0 +1,4 @@
+max abs dx 55.0
+frame0 vs v10 max 0 mean 0.0
+clip lo 405384 clip hi 104189
+wrote /workspace/manifest/v14/manifest_wisps_loop.mp4 /workspace/manifest/v14/manifest_wisps_loop.gif

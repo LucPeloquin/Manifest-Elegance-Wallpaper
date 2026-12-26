@@ -1,0 +1,13 @@
+import cv2, numpy as np
+L=lambda p: cv2.imread(p).astype(int)
+b8=L('../v8/background_plate.png'); b10=L('../v10/background_plate.png')
+p8=L('../v8/preview_0440.png'); p10=L('../v10/preview_0440.png')
+print('shapes', b8.shape, b10.shape, p8.shape, p10.shape)
+crop=(slice(400,650),slice(840,1070))
+d=np.abs(b8-b10); print('bg plates full: changed px', int((d.sum(2)>0).sum()), 'max', d.max())
+print('bg plates crop identical:', np.array_equal(b8[crop], b10[crop]), 'max', np.abs(b8[crop]-b10[crop]).max())
+print('4:40 previews crop identical:', np.array_equal(p8[crop], p10[crop]), 'max', np.abs(p8[crop]-p10[crop]).max())
+d=np.abs(p8-p10); ys,xs=np.nonzero(d.sum(2)>0); print('4:40 previews full changed px', len(ys), 'bbox y', ys.min(), ys.max(), 'x', xs.min(), xs.max())
+d=np.abs(b8-b10); ys,xs=np.nonzero(d.sum(2)>0); print('bg plates diff bbox y', ys.min(), ys.max(), 'x', xs.min(), xs.max())
+# where does v10 plate differ from v10 4:40 preview (i.e. hand pixels)
+d=np.abs(b10-p10); ys,xs=np.nonzero(d.sum(2)>0); print('v10 plate vs v10 0440 hand bbox y', ys.min(), ys.max(), 'x', xs.min(), xs.max(), 'count', len(ys))

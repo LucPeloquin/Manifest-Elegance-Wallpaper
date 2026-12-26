@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Manifest Elegance Clock</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+  canvas { position: absolute; display: block; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// Static background. Dial pixels are rebuilt from two 8-bit difference images
+// so the package stays small and pixel-identical to the pre-rendered hands.
+(function () {
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  const CROP_X = 840, CROP_Y = 400, CROP_W = 230, CROP_H = 250;
+
+  const bg = new Image();
+  bg.src = 'background_plate.png';
+
+  const cache = new Array(720);
+  let shownIndex = -1;
+  let bgData = null;
+
+  function frameFor(d) {
+    return (d.getHours() % 12) * 60 + d.getMinutes();
+  }
+  function pad(i) { return String(i).padStart(3, '0'); }
+
+  function loadImage(src) {
+    return new Promise(function (resolve, reject) {
+      const img = new Image();
+      img.onload = function () { resolve(img); };
+      img.onerror = reject;
+      img.src = src;
+    });
+  }
+
+  function pixels(img) {
+    const c = document.createElement('canvas');
+    c.width = img.naturalWidth;
+    c.height = img.naturalHeight;
+    const x = c.getContext('2d', { willReadFrequently: true });
+    x.drawImage(img, 0, 0);
+    return x.getImageData(0, 0, c.width, c.height);
+  }
+
+  function loadFrame(i) {
+    if (cache[i]) return cache[i];
+    cache[i] = Promise.all([
+      loadImage('frames_lo/m_' + pad(i) + '.png'),
+      loadImage('frames_hi/m_' + pad(i) + '.png')
+    ]).then(function (imgs) {
+      const lo = pixels(imgs[0]);
+      const hi = pixels(imgs[1]);
+      const out = ctx.createImageData(CROP_W, CROP_H);
+      for (let y = 0; y < CROP_H; y++) {
+        for (let x = 0; x < CROP_W; x++) {
+          const p = (y * CROP_W + x) * 4;
+          const bp = ((y + CROP_Y) * 1920 + (x + CROP_X)) * 4;
+          for (let k = 0; k < 3; k++) {
+            const val = lo.data[p + k] + (hi.data[p + k] << 8);
+            out.data[p + k] = bgData.data[bp + k] + val - 256;
+          }
+          out.data[p + 3] = 255;
+        }
+      }
+      return out;
+    });
+    return cache[i];
+  }
+
+  function fit() {
+    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    canvas.style.width = (1920 * s) + 'px';
+    canvas.style.height = (1080 * s) + 'px';
+    canvas.style.left = ((window.innerWidth - 1920 * s) / 2) + 'px';
+    canvas.style.top = ((window.innerHeight - 1080 * s) / 2) + 'px';
+  }
+
+  function draw() {
+    if (!bgData) return;
+    const i = frameFor(new Date());
+    if (i === shownIndex) return;
+    const want = i;
+    loadFrame(want).then(function (dial) {
+      if (frameFor(new Date()) !== want) return;
+      ctx.putImageData(bgData, 0, 0);
+      ctx.putImageData(dial, CROP_X, CROP_Y);
+      shownIndex = want;
+      loadFrame((want + 1) % 720);
+    });
+  }
+
+  function scheduleNextMinute() {
+    const now = new Date();
+    const ms = 60000 - (now.getSeconds() * 1000 + now.getMilliseconds()) + 30;
+    setTimeout(function () { draw(); scheduleNextMinute(); }, ms);
+  }
+
+  bg.onload = function () {
+    ctx.drawImage(bg, 0, 0, 1920, 1080);
+    bgData = ctx.getImageData(0, 0, 1920, 1080);
+    draw();
+  };
+  window.addEventListener('resize', fit);
+  document.addEventListener('visibilitychange', draw);
+  setInterval(draw, 5000);
+  fit();
+  scheduleNextMinute();
+})();
+</script>
+</body>
+</html>

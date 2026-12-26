@@ -1,0 +1,28 @@
+Manifest Elegance v14 verification
+
+Motion: dx = envelope * 55 * sin(2*pi*i/240). Envelope is the v13 smoothstep from the bracelet (TOP_ATTACH 148, BOT_ATTACH 916) to the outer tip, times the v13 column mask (fade x 700-730 and 1190-1220), limited to rows above 148 and below 916. No spatial sine along the beam. Top and bottom use the same sign.
+
+frame 0 vs /workspace/manifest/v10/preview_0440.png: identical, max difference 0, changed pixels 0.
+frame 120 (middle crossing) vs v10: max difference 0.
+
+Tip centroid offset from frame 0:
+  top tip:    f0 0.0, f60 +55.3, f120 0.0, f180 -55.8, f239 -1.4
+  bottom tip: f0 0.0, f60 +55.0, f120 0.0, f180 -54.9, f239 -1.5
+  top/bottom tip correlation 1.0000 (same screen direction)
+  near bracelet: top within +/-1.4 px, bottom within +/-2.3 px
+Centerline offset along each beam at the extremes grows steadily from the bracelet to the tip with one sign, matching the envelope. No reversal along the beam.
+
+Background, source PNG frames, dark low-glow pixels beside the beams:
+  temporal std mean 0.062, p95 0.58 (v13 was 0.057)
+  high-pass correlation vs frame 0: 0.99987 to 1.0
+  outside the glow support: temporal std mean 0.010
+  outside the top/bottom beam columns (diagonals, watch, hands, glass): max change vs frame 0 = 0
+Decoded MP4 dark low-glow temporal std mean 0.074, correlation vs frame 0 about 0.9990 to 0.9992.
+
+Bracelet: difference vs frame 0 is 0 on the bracelet body (rows 150-170 and 900-915). Change tapers to 0 at the attachment rows. No detachment seen.
+
+Clipping: at the extremes the float composite goes slightly outside 0-255 inside the beam body (about 2200 samples below 0, about 700 above 255 per extreme frame), then is clipped on save. These are speckles in the red/purple part of the beam, not a cut edge. v13 had the same kind of out-of-range samples. On the left extreme the glow support edge (x 760) lands near x 705, inside the column fade, but the tip still travels about 55 px left and the side background changes by only 1-2 levels, so no visible hard edge.
+
+Loop seam, source: mean change f239 to f0 is 0.045, median consecutive change 0.034. Frame 239 is one step before the center, as expected.
+
+Export: MP4 H.264 High, 1920x1080, 30 fps, 240 frames, 8.000 s, yuv420p, moov before mdat (faststart). GIF 960x540, 15 fps, 120 frames, 8.000 s.
