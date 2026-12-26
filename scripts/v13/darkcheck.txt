@@ -1,0 +1,21 @@
+loaded (240, 1080, 1920)
+dark lowglow all beam bands n 406175 tvar mean 0.05 p95 0.451 max 2.929 range mean 0.178 range p95 1.0
+dark lowglow top L n 81658 tvar mean 0.057 p95 0.481 max 2.734 range mean 0.199 range p95 2.0
+dark lowglow top R n 84150 tvar mean 0.043 p95 0.0 max 2.669 range mean 0.156 range p95 0.0
+dark lowglow bot L n 119457 tvar mean 0.056 p95 0.624 max 2.494 range mean 0.196 range p95 2.0
+dark lowglow bot R n 120910 tvar mean 0.043 p95 0.353 max 2.929 range mean 0.162 range p95 1.0
+outside glow support n 445486 tvar mean 0.005 p95 0.0 max 2.129 range mean 0.021 range p95 0.0
+frame 30 top sides hp corr vs f0 1.000 mean abs diff 0.039
+frame 30 bot sides hp corr vs f0 1.000 mean abs diff 0.043
+frame 60 top sides hp corr vs f0 1.000 mean abs diff 0.055
+frame 60 bot sides hp corr vs f0 1.000 mean abs diff 0.056
+frame 90 top sides hp corr vs f0 1.000 mean abs diff 0.060
+frame 90 bot sides hp corr vs f0 1.000 mean abs diff 0.068
+frame 120 top sides hp corr vs f0 1.000 mean abs diff 0.066
+frame 120 bot sides hp corr vs f0 1.000 mean abs diff 0.067
+frame 148 top sides hp corr vs f0 1.000 mean abs diff 0.066
+frame 148 bot sides hp corr vs f0 1.000 mean abs diff 0.060
+frame 180 top sides hp corr vs f0 1.000 mean abs diff 0.059
+frame 180 bot sides hp corr vs f0 1.000 mean abs diff 0.042
+frame 210 top sides hp corr vs f0 1.000 mean abs diff 0.047
+frame 210 bot sides hp corr vs f0 1.000 mean abs diff 0.044

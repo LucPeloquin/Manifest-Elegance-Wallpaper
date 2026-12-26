@@ -1,0 +1,4 @@
+low 36 max dx 49.83 max slope 1.409 phase0 21.33
+low 48 max dx 66.44 max slope 1.879 phase0 28.43
+mid 34 max dx 52.63 max slope 2.131 phase0 19.97
+sway 40 max dx 55.84 max slope 0.71 phase0 23.47

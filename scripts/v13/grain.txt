@@ -1,0 +1,45 @@
+glow abs mean by x bands, top y 0:140
+740 glow mean 0.0 glow std 0.0 static std 9.03 p mean 53.5
+760 glow mean -0.63 glow std 1.43 static std 8.89 p mean 52.9
+780 glow mean 0.29 glow std 1.51 static std 8.78 p mean 53.9
+800 glow mean 0.77 glow std 2.08 static std 8.35 p mean 54.3
+820 glow mean 2.63 glow std 2.82 static std 8.3 p mean 56.3
+840 glow mean 5.07 glow std 4.12 static std 7.52 p mean 58.7
+860 glow mean 10.59 glow std 8.51 static std 6.95 p mean 64.2
+880 glow mean 23.44 glow std 14.65 static std 5.33 p mean 77.1
+900 glow mean 43.91 glow std 22.97 static std 3.26 p mean 97.6
+920 glow mean 60.76 glow std 18.05 static std 1.98 p mean 114.5
+940 glow mean 64.36 glow std 15.79 static std 1.39 p mean 118.1
+960 glow mean 61.03 glow std 14.37 static std 1.82 p mean 114.8
+980 glow mean 47.99 glow std 14.18 static std 4.18 p mean 101.8
+1000 glow mean 21.94 glow std 12.42 static std 5.76 p mean 75.7
+1020 glow mean 11.02 glow std 5.36 static std 7.09 p mean 64.8
+1040 glow mean 5.6 glow std 3.76 static std 7.9 p mean 59.4
+1060 glow mean 2.77 glow std 2.55 static std 8.21 p mean 56.6
+1080 glow mean 1.55 glow std 2.51 static std 8.47 p mean 55.3
+1100 glow mean 0.22 glow std 1.6 static std 8.95 p mean 54.2
+1120 glow mean -0.15 glow std 1.14 static std 8.69 p mean 53.5
+bottom y 940:1080
+740 glow mean 0.0 glow std 0.0 static std 5.93 p mean 33.4
+760 glow mean -0.5 glow std 0.96 static std 5.47 p mean 33.2
+780 glow mean -1.23 glow std 1.05 static std 5.45 p mean 32.4
+800 glow mean -1.62 glow std 1.5 static std 5.14 p mean 32.1
+820 glow mean -2.39 glow std 2.25 static std 5.08 p mean 31.3
+840 glow mean -3.6 glow std 3.7 static std 4.61 p mean 30.0
+860 glow mean -3.81 glow std 5.3 static std 4.57 p mean 29.8
+880 glow mean 1.7 glow std 9.84 static std 3.84 p mean 35.2
+900 glow mean 16.3 glow std 16.3 static std 3.01 p mean 49.9
+920 glow mean 48.02 glow std 28.7 static std 3.68 p mean 81.6
+940 glow mean 46.8 glow std 22.27 static std 1.68 p mean 80.3
+960 glow mean 49.25 glow std 26.06 static std 1.91 p mean 82.7
+980 glow mean 58.0 glow std 21.76 static std 1.43 p mean 91.5
+1000 glow mean 32.99 glow std 13.87 static std 2.04 p mean 66.4
+1020 glow mean 12.84 glow std 6.97 static std 3.6 p mean 46.3
+1040 glow mean 2.38 glow std 4.19 static std 4.24 p mean 35.7
+1060 glow mean 0.59 glow std 2.83 static std 5.13 p mean 34.0
+1080 glow mean -0.18 glow std 1.93 static std 5.45 p mean 33.1
+1100 glow mean -0.18 glow std 1.06 static std 5.52 p mean 33.2
+1120 glow mean -0.01 glow std 0.68 static std 5.49 p mean 33.3
+hp glow std top sides 0.659570574760437 0.5432789325714111
+hp static std top sides 7.662325382232666
+hp p std far bg 7.704184055328369

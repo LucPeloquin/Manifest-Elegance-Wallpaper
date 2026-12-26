@@ -1,0 +1,29 @@
+frame 0 lo 0 hi 0 min 0.0 max 255.0
+frame 40 lo 1230 hi 239 min -12.39 max 267.05
+  lo bbox 0 1056 902 1039 outside 0
+  hi bbox 0 1079 910 1022
+frame 60 lo 1459 hi 255 min -13.24 max 266.61
+  lo bbox 0 1057 897 1050 outside 0
+  hi bbox 0 1078 902 1034
+frame 90 lo 1732 hi 319 min -17.9 max 266.58
+  lo bbox 0 1060 881 1061 outside 0
+  hi bbox 0 1077 887 1033
+frame 120 lo 2141 hi 656 min -20.11 max 268.48
+  lo bbox 2 1076 855 1066 outside 0
+  hi bbox 0 1078 870 1042
+frame 150 lo 2362 hi 822 min -21.67 max 270.74
+  lo bbox 0 1079 854 1050 outside 0
+  hi bbox 0 1079 861 1041
+frame 180 lo 2131 hi 656 min -21.64 max 269.68
+  lo bbox 0 1058 857 1034 outside 0
+  hi bbox 0 1079 868 1030
+frame 210 lo 1620 hi 319 min -19.27 max 266.76
+  lo bbox 0 1055 886 1011 outside 0
+  hi bbox 0 1076 895 1002
+saved 30 outside max 0 changed 0
+saved 60 outside max 0 changed 0
+saved 90 outside max 0 changed 0
+saved 120 outside max 3 changed 228
+saved 150 outside max 5 changed 471
+saved 180 outside max 6 changed 450
+saved 210 outside max 4 changed 52

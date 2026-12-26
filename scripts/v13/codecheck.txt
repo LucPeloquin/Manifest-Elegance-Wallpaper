@@ -1,0 +1,14 @@
+decoded (240, 1080, 1920)
+src darklow tvar (0.05034469813108444, 0.45757511258125305, 2.9291510581970215)
+dec darklow tvar (0.06067628040909767, 0.497895210981369, 2.8892714977264404)
+decode error darklow mean 0.6196238994598389 p95 2.0 max 5.0
+decode error full mean 0.7143954634666443
+src side tvar (0.5187316536903381, 1.79807710647583, 7.799239158630371)
+dec side tvar (0.5584337711334229, 1.9071967601776123, 7.7699689865112305)
+decode error side mean 0.6622706055641174 p95 2.0
+src frame 60 dark hp corr 0.9998 mad 0.056
+src frame 120 dark hp corr 0.9998 mad 0.067
+src frame 148 dark hp corr 0.9998 mad 0.063
+dec frame 60 dark hp corr 0.9992 mad 0.081
+dec frame 120 dark hp corr 0.9991 mad 0.093
+dec frame 148 dark hp corr 0.999 mad 0.091

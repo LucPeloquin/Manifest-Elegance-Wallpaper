@@ -1,0 +1,4 @@
+h1.5 side std 4.43 core diff 1.33
+h2.5 side std 4.4 core diff 2.1
+h4.0 side std 4.37 core diff 3.0
+bil side std 4.37 core diff 1.08
