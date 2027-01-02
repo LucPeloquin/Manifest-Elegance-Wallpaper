@@ -10,6 +10,7 @@
 </head>
 <body>
 <canvas id="c" width="1920" height="1080"></canvas>
+<script src="wisps.js"></script>
 <script>
 // Static background. Dial pixels are rebuilt from two 8-bit difference images
 // so the package stays small and pixel-identical to the pre-rendered hands.
@@ -74,7 +75,7 @@
   }
 
   function fit() {
-    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    const s = Math.max(window.innerWidth / 1920, window.innerHeight / 1080);
     canvas.style.width = (1920 * s) + 'px';
     canvas.style.height = (1080 * s) + 'px';
     canvas.style.left = ((window.innerWidth - 1920 * s) / 2) + 'px';
@@ -88,10 +89,14 @@
     const want = i;
     loadFrame(want).then(function (dial) {
       if (frameFor(new Date()) !== want) return;
-      ctx.putImageData(bgData, 0, 0);
       ctx.putImageData(dial, CROP_X, CROP_Y);
       shownIndex = want;
-      loadFrame((want + 1) % 720);
+      // Keep only the current and next frame decoded; the rest would hold ~165 MB.
+      const keep = (want + 1) % 720;
+      for (let k = 0; k < cache.length; k++) {
+        if (cache[k] && k !== want && k !== keep) cache[k] = null;
+      }
+      loadFrame(keep);
     });
   }
 
@@ -104,6 +109,7 @@
   bg.onload = function () {
     ctx.drawImage(bg, 0, 0, 1920, 1080);
     bgData = ctx.getImageData(0, 0, 1920, 1080);
+    startWisps(ctx);
     draw();
   };
   window.addEventListener('resize', fit);
